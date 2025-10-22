@@ -3,8 +3,6 @@
 *.dll
 *.so
 *.dylib
-customer-service
-shipment-service
 
 *.test
 
